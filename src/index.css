@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Modo escuro por classe (o botão do cabeçalho alterna `.dark` no <html>). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
