@@ -1,0 +1,13 @@
+# LotoPro — configuração do Supabase CLI (Edge Functions).
+# verify_jwt = false porque a autenticação é feita DENTRO da função
+# (service_role key do pg_cron ou JWT de admin, ver _shared/auth.ts).
+
+[functions.sync-lottery]
+verify_jwt = false
+
+[functions.backfill-prizes]
+verify_jwt = false
+
+[functions.mp-webhook]
+verify_jwt = false
+
